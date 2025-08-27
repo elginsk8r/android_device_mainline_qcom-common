@@ -14,6 +14,15 @@ phony {
 }
 
 phony {
+    name: "linux_firmware_qcom-sc7280",
+    required: [
+        "linux_firmware_ath11k-wcn6750-board2",
+        "linux_firmware_ath11k-wcn6750-sc7280",
+        "linux_firmware_qcom-a660",
+    ],
+}
+
+phony {
     name: "linux_firmware_qcom-sdm670",
     required: [
         "linux_firmware_qcom-a630",

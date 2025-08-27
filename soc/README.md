@@ -32,6 +32,13 @@
 ### msm8998
 - Qualcomm Snapdragon 835 `msm8998`
 
+### sc7280
+- Qualcomm Snapdragon 778G  `sm7325`
+- Qualcomm Snapdragon 778G+ `sm7325-ae`
+- Qualcomm Snapdragon 782G  `sm7325-af`
+- Qualcomm Snapdragon 7+ Gen 3 `sc7280`
+- Qualcomm QCM6490 `qcm6490`
+
 ### sdm670
 - Qualcomm Snapdragon 670 `sdm670`
 - Qualcomm Snapdragon 710 `sdm710`
