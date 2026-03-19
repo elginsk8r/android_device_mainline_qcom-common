@@ -14,6 +14,9 @@ PRODUCT_VENDOR_PROPERTIES += \
     ro.opengles.version=196609
 endif
 
+# LK2ND
+TARGET_LK2ND_COMPAT ?= true
+
 # Modem
 PRODUCT_PACKAGES += \
     rmtfs \

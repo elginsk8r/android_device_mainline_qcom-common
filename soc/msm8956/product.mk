@@ -27,3 +27,6 @@ endif
 # Init
 PRODUCT_PACKAGES += \
     init.mainline.qcom.msm8956.rc
+
+# LK2ND
+TARGET_LK2ND_COMPAT ?= true
