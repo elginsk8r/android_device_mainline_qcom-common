@@ -16,7 +16,7 @@ LK2ND_MAKE_FLAGS := \
     -j$(shell getconf _NPROCESSORS_ONLN) \
     BOOTLOADER_OUT=$(BUILD_TOP)/$(LK2ND_OUT_DIR) \
     DTC=$(BUILD_TOP)/$(HOST_OUT_EXECUTABLES)/dtc \
-    TOOLCHAIN_PREFIX=/usr/bin/arm-none-eabi- \
+    TOOLCHAIN_PREFIX=$(BUILD_TOP)/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9/bin/arm-linux-androideabi- \
     $(TARGET_LK2ND_MAKE_FLAGS)
 
 LK2ND_SOURCE_FILES := $(shell find $(LK2ND_SOURCE) -name .git -prune -o -type f -print)
