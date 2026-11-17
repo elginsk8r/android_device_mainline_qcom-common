@@ -6,7 +6,7 @@
 # Firmware
 ## Note: linux-firmware repo does not have a540_gpmu.fw2
 PRODUCT_PACKAGES += \
-    linux_firmware_qcom-a530
+    linux_firmware_qcom-msm89xx
 
 # Graphics (Mesa)
 ifeq ($(TARGET_GRAPHICS),mesa)

@@ -5,7 +5,7 @@
 
 # Firmware
 PRODUCT_PACKAGES += \
-    linux_firmware_qcom-a630
+    linux_firmware_qcom-sdm670
 
 # Init
 PRODUCT_PACKAGES += \

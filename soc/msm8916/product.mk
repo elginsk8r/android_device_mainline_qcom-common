@@ -8,9 +8,7 @@ $(call soong_config_set,mainline_qcom_common_soc,primary_audio_policy_configurat
 
 # Firmware
 PRODUCT_PACKAGES += \
-    linux_firmware_qcom-a300 \
-    linux_firmware_qcom-a420 \
-    linux_firmware_qcom-venus-1.8
+    linux_firmware_qcom-msm89xx
 
 # Firmware symlinks
 PRODUCT_PACKAGES += \

@@ -1,0 +1,56 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+phony {
+    name: "linux_firmware_qcom-msm89xx",
+    required: [
+        "linux_firmware_qcom-a300",
+        "linux_firmware_qcom-a530",
+        "linux_firmware_qcom-a420",
+        "linux_firmware_qcom-venus-1.8",
+    ],
+}
+
+phony {
+    name: "linux_firmware_qcom-sdm670",
+    required: [
+        "linux_firmware_qcom-a630",
+    ],
+}
+
+phony {
+    name: "linux_firmware_qcom-sm7150",
+    required: [
+        "linux_firmware_ath10k-wcn3990",
+        "linux_firmware_qcom-a630",
+    ],
+}
+
+phony {
+    name: "linux_firmware_qcom-sm7750",
+    required: [
+        "linux_firmware_qcom-a722",
+    ],
+}
+
+phony {
+    name: "linux_firmware_qcom-sm8550",
+    required: [
+        "linux_firmware_ath12k-wcn7850",
+        "linux_firmware_qca-wcn785x",
+        "linux_firmware_qcom-a740",
+        "linux_firmware_qcom_vpu30_p4_s7",
+        "linux_firmware_qcom_vpu30_p4-symlink-1",
+    ],
+}
+
+phony {
+    name: "linux_firmware_qcom-sm8750",
+    required: [
+        "linux_firmware_qcom-a830",
+        "linux_firmware_qcom_vpu35_p4-symlink-1",
+        "linux_firmware_qcom_vpu35_p4_s7",
+    ],
+}

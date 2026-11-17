@@ -20,6 +20,10 @@ endif
 PRODUCT_PACKAGES += \
     hexagonrpcd_adsp_rootpd_phony
 
+# Firmware
+PRODUCT_PACKAGES += \
+    linux_firmware_qcom-sm8750
+
 # Graphics (Mesa)
 ifeq ($(TARGET_GRAPHICS),mesa)
 PRODUCT_COPY_FILES += \

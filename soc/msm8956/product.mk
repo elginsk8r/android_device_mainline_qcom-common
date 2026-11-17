@@ -11,7 +11,7 @@ PRODUCT_VENDOR_PROPERTIES += bluetooth.le.disable_apcf_extended_features?=1
 
 # Firmware
 PRODUCT_PACKAGES += \
-    linux_firmware_qcom-a530
+    linux_firmware_qcom-msm89xx
 
 # Firmware symlinks
 PRODUCT_PACKAGES += \
