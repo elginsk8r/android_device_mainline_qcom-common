@@ -18,7 +18,8 @@ PRODUCT_PACKAGES += \
 # Firmware symlinks
 PRODUCT_PACKAGES += \
     mainline_qcom-common_symlink_persist_firmware_qcom_sensors_sns.reg \
-    mainline_qcom-common_symlink_persist_firmware_wlan_prima_WCNSS_qcom_wlan_nv.bin
+    mainline_qcom-common_symlink_persist_firmware_wlan_prima_WCNSS_qcom_wlan_nv.bin \
+    mainline_qcom-common_symlink_fallback_firmware_wlan_prima_WCNSS_qcom_wlan_nv.bin
 
 # Init
 PRODUCT_PACKAGES += \

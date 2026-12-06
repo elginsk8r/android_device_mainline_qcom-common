@@ -17,6 +17,16 @@ install_symlink {
     symlink_target: "/mnt/vendor/persist/sensors/sns.reg",
 }
 
+// Generic fallback for devices without a NV in persist. ueventd searches
+// /vendor/firmware/fallback/ last, so a persist NV still takes priority.
+install_symlink {
+    name: "mainline_qcom-common_symlink_fallback_firmware_wlan_prima_WCNSS_qcom_wlan_nv.bin",
+    vendor: true,
+    installed_location: "firmware/fallback/wlan/prima/WCNSS_qcom_wlan_nv.bin",
+    symlink_target: "/vendor/firmware/qcom/apq8016/WCNSS_qcom_wlan_nv_sbc.bin",
+    required: ["linux_firmware_qcom-apq8016"],
+}
+
 // Not recommended to be used
 phony {
     name: "all_mainline_qcom-common_symlink_persist_firmware",
