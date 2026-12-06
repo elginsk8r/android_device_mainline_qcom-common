@@ -10,3 +10,6 @@ on early-boot && property:ro.hardware.egl=mesa && property:vendor.qcom.soc.msm_d
 # Modem
 on early-boot && property:vendor.qcom.soc.machine=MSM8916
     setprop ro.vendor.qcom.soc.enable_modem_services 1
+
+on early-boot && property:vendor.qcom.soc.machine=APQ8016
+    setprop ro.vendor.qcom.soc.enable_modem_services 1
